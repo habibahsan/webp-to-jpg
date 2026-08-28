@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>WebP to JPG</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <main class="app">
+    <header>
+      <h1>WebP to JPG</h1>
+      <p>Convert WebP images to JPG.</p>
+    </header>
+
+    <section id="dropzone" class="dropzone" tabindex="0" role="button" aria-label="Choose WebP files">
+      <input id="fileInput" type="file" accept="image/webp,.webp" multiple hidden>
+      <div class="drop-icon">＋</div>
+      <strong>Drop WebP images here</strong>
+      <span>or click to browse</span>
+    </section>
+
+    <section id="fileList" class="file-list" aria-live="polite"></section>
+
+    <button id="convertButton" class="primary" type="button" disabled>
+      Convert & Download
+    </button>
+
+    <p id="status" class="status" role="status"></p>
+  </main>
+  <script type="module" src="popup.js"></script>
+</body>
+</html>

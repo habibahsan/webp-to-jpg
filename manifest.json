@@ -1,0 +1,33 @@
+{
+  "manifest_version": 3,
+  "name": "WebP to JPG",
+  "version": "1.0.0",
+  "description": "Convert WebP images to JPG locally. No uploads, tracking, or external requests.",
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "WebP to JPG"
+  },
+  "background": {
+    "service_worker": "service-worker.js",
+    "type": "module"
+  },
+  "permissions": [
+    "downloads",
+    "contextMenus",
+    "offscreen"
+  ],
+  "host_permissions": [],
+  "icons": {
+    "16": "icons/16.png",
+    "32": "icons/32.png",
+    "48": "icons/48.png",
+    "128": "icons/128.png"
+  },
+  "content_security_policy": {
+    "extension_pages": "script-src 'self'; object-src 'self'"
+  },
+  "optional_host_permissions": [
+    "http://*/*",
+    "https://*/*"
+  ]
+}
